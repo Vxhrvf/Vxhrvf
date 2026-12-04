@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @Vxhrvf
 - 👀 I’m interested in creating automation Tools & Web Scraping Tools
-- 🌱 I’m currently learning Python, and I want to Master at least 3 Languages...
 - 💞️ I’m looking to collaborate on with any person that has the same passion..
 - 📫 How to reach me ...
 
